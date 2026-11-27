@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bharat in Numbers — India's National Statistics</title>
+<meta name="description" content="India's key national statistics in one place: population, economy, states, languages, health and education, with sources and years for every figure.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">§</span>
+      <div>
+        <h1>Bharat in Numbers</h1>
+        <p class="tagline">India's national statistics, sourced and dated</p>
+      </div>
+    </div>
+    <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch colour theme">Dark mode</button>
+  </div>
+  <nav class="wrap tabs" aria-label="Sections">
+    <button type="button" class="tab is-active" data-section="overview">Overview</button>
+    <button type="button" class="tab" data-section="people">People</button>
+    <button type="button" class="tab" data-section="economy">Economy</button>
+    <button type="button" class="tab" data-section="states">States</button>
+    <button type="button" class="tab" data-section="languages">Languages</button>
+    <button type="button" class="tab" data-section="health">Health &amp; Education</button>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <!-- ================= OVERVIEW ================= -->
+  <section id="section-overview" class="section is-active">
+    <h2 class="section-title">India at a glance</h2>
+    <p class="lede">The headline numbers for the world's most populous country. Every figure names its source and year — hover or tap any chart bar for the exact value behind it.</p>
+    <div class="stat-grid" id="headlineCards"></div>
+    <div class="panel">
+      <h3>How to read this page</h3>
+      <p>India's last full census was in <strong>2011</strong> (1,210,854,977 people). More recent totals are <strong>estimates</strong> from the UN and World Bank and are labelled as such wherever they appear. State figures use today's boundaries: Andhra Pradesh and Telangana are shown separately (split in 2014), as are Jammu &amp; Kashmir and Ladakh (split in 2019), and Dadra &amp; Nagar Haveli and Daman &amp; Diu are shown as the single union territory they became in 2020.</p>
+    </div>
+    <div class="panel-grid">
+      <div class="panel">
+        <h3>Population, census by census</h3>
+        <div id="overviewPopChart" class="chart"></div>
+        <p class="source">Source: Census of India 1951–2011; 2024 estimate: UN World Population Prospects 2024.</p>
+      </div>
+      <div class="panel">
+        <h3>GDP, 1960–2025</h3>
+        <div id="overviewGdpChart" class="chart"></div>
+        <p class="source">Source: World Bank, GDP (current US$).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PEOPLE ================= -->
+  <section id="section-people" class="section">
+    <h2 class="section-title">People</h2>
+    <p class="lede">1.45 billion people in 2024 — more than any other country. Growth is slowing: fertility is now about 2.0 children per woman, near replacement level.</p>
+    <div class="stat-grid" id="peopleCards"></div>
+    <div class="panel-grid">
+      <div class="panel">
+        <h3>Population growth, 1951–2024</h3>
+        <div id="peoplePopChart" class="chart"></div>
+        <p class="source">Source: Census of India 1951–2011; 2024 estimate: UN WPP 2024 (1,450,935,791).</p>
+      </div>
+      <div class="panel">
+        <h3>Age structure, 2024</h3>
+        <div id="ageDonut" class="chart"></div>
+        <p class="source">Source: World Bank 2024 — under 15: 24.6%, 65 and over: 7.1%, working age (15–64): the remainder.</p>
+      </div>
+    </div>
+    <div class="panel-grid">
+      <div class="panel">
+        <h3>Urban share of population</h3>
+        <div id="urbanChart" class="chart"></div>
+        <p class="source">Source: Census of India 2011 (31.16%); 2020s estimate about 36% (World Bank).</p>
+      </div>
+      <div class="panel">
+        <h3>Sex ratio (females per 1,000 males)</h3>
+        <div id="sexRatioChart" class="chart"></div>
+        <p class="source">Source: Census of India 2011 — overall 943, child (age 0–6) 919.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ECONOMY ================= -->
+  <section id="section-economy" class="section">
+    <h2 class="section-title">Economy</h2>
+    <p class="lede">From $37 billion in 1960 to about $4 trillion in 2025 — a hundred-fold rise in nominal terms, with the fastest growth since the 1990s.</p>
+    <div class="stat-grid" id="economyCards"></div>
+    <div class="panel">
+      <h3>GDP in current US dollars, 1960–2025</h3>
+      <div id="economyGdpChart" class="chart"></div>
+      <p class="source">Source: World Bank, GDP (current US$). 2025 figure is the World Bank's latest published value.</p>
+    </div>
+    <div class="panel-grid">
+      <div class="panel">
+        <h3>GDP per person, 2024</h3>
+        <div id="perCapitaChart" class="chart"></div>
+        <p class="source">Source: World Bank 2024 — $2,592 per person.</p>
+      </div>
+      <div class="panel">
+        <h3>What the numbers mean</h3>
+        <p>India's economy grew from <strong>$468 billion in 2000</strong> to <strong>$3.76 trillion in 2024</strong>. Spread across 1.45 billion people, that is <strong>$2,592 per person</strong> (2024) — still low by world standards, which is why the same country can be both a top-five economy by total size and a lower-middle-income country per person.</p>
+        <p class="source">Sources: World Bank 2024 (GDP, GDP per capita); UN WPP 2024 (population).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STATES ================= -->
+  <section id="section-states" class="section">
+    <h2 class="section-title">States &amp; union territories</h2>
+    <p class="lede">28 states and 8 union territories, counted in Census 2011 and shown on today's boundaries. Search the table, or click a column heading to sort it.</p>
+    <div class="panel">
+      <h3>The ten most populous states, 2011</h3>
+      <div id="topStatesChart" class="chart"></div>
+      <p class="source">Source: Census of India 2011. Uttar Pradesh alone (199.8 million) would rank among the world's largest countries.</p>
+    </div>
+    <div class="panel">
+      <div class="table-tools">
+        <label class="search-box">
+          <span class="search-label">Search states</span>
+          <input id="stateSearch" type="search" placeholder="Type a name, e.g. Kerala" autocomplete="off">
+        </label>
+        <p class="table-count" id="stateCount"></p>
+      </div>
+      <div class="table-scroll">
+        <table id="statesTable">
+          <thead>
+            <tr>
+              <th><button type="button" class="sort-btn" data-sort="name">State / UT</button></th>
+              <th><button type="button" class="sort-btn" data-sort="type">Kind</button></th>
+              <th class="num"><button type="button" class="sort-btn" data-sort="pop">Population 2011</button></th>
+              <th class="num"><button type="button" class="sort-btn" data-sort="density">Density /km²</button></th>
+              <th class="num"><button type="button" class="sort-btn" data-sort="sexRatio">Sex ratio</button></th>
+            </tr>
+          </thead>
+          <tbody id="statesBody"></tbody>
+        </table>
+      </div>
+      <p class="source">Source: Census of India 2011 (Primary Census Abstract). Density = people per km²; sex ratio = females per 1,000 males. Split states shown on present boundaries; densities for split units computed from Census 2011 population and area.</p>
+    </div>
+  </section>
+
+  <!-- ================= LANGUAGES ================= -->
+  <section id="section-languages" class="section">
+    <h2 class="section-title">Languages</h2>
+    <p class="lede">India has 22 scheduled languages. Hindi is the mother tongue of 43.6% of the country — no other language reaches 10%.</p>
+    <div class="stat-grid" id="languageCards"></div>
+    <div class="panel">
+      <h3>Mother tongue share of population, 2011</h3>
+      <div id="languageChart" class="chart"></div>
+      <p class="source">Source: Census of India 2011, language table (mother tongue). The 13 languages above cover about 94% of the population; the rest is grouped as "All other languages".</p>
+    </div>
+    <div class="panel">
+      <h3>Reading the language map</h3>
+      <p>The Census records hundreds of mother tongues, grouped under 22 scheduled languages. The top five — Hindi, Bengali, Marathi, Telugu and Tamil — are each spoken by more people than most countries have citizens: Bengali alone (8.03% of 1.21 billion) is about 97 million speakers.</p>
+      <p class="source">Source: Census of India 2011.</p>
+    </div>
+  </section>
+
+  <!-- ================= HEALTH & EDUCATION ================= -->
+  <section id="section-health" class="section">
+    <h2 class="section-title">Health &amp; education</h2>
+    <p class="lede">People live longer and read more than a generation ago — life expectancy is 72.2 years and literacy reached 74% in 2011, with a persistent gap between men and women.</p>
+    <div class="stat-grid" id="healthCards"></div>
+    <div class="panel-grid">
+      <div class="panel">
+        <h3>Literacy rate, 2011</h3>
+        <div id="literacyChart" class="chart"></div>
+        <p class="source">Source: Census of India 2011 — overall 74.04%, men 82.14%, women 65.46% (age 7 and above).</p>
+      </div>
+      <div class="panel">
+        <h3>Life expectancy and fertility</h3>
+        <div id="healthChart" class="chart"></div>
+        <p class="source">Sources: World Bank 2024 — life expectancy 72.2 years; total fertility rate about 2.0 children per woman (2024).</p>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>Why these two charts belong together</h3>
+      <p>As literacy rose — especially among women — families grew smaller. Fertility near <strong>2.0</strong> means population growth now comes mostly from momentum (a large young generation having children), not from large families. The next census (due 2027) will show how far both lines have moved since 2011.</p>
+      <p class="source">Sources: Census of India 2011; World Bank 2024.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap footer">
+  <p><strong>Bharat in Numbers</strong> — an independent summary of India's official statistics. Figures are from the Census of India (2011), the UN World Population Prospects (2024) and the World Bank (2024–2025), and are labelled with their source and year throughout. Estimates are labelled as estimates.</p>
+  <p class="footer-note">Built as a static site: every number on this page is baked into its own files and nothing is fetched from the network.</p>
+</footer>
+
+<div id="tooltip" class="tooltip" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
